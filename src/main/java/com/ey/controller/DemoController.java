@@ -9,4 +9,8 @@ public class DemoController {
 public String home() {
 	return "Welcome  Spring home";
 }
+@GetMapping("/home")
+public String home1() {
+	return "Welcome  Spring home (/home)";
+}
 }
