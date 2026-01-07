@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class DemoController {
 @GetMapping
 public String home() {
-	return "Welcome home";
+	return "Welcome  Spring home";
 }
 }
